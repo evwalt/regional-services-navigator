@@ -16,6 +16,6 @@ summary { cursor: pointer; }
 blockquote { margin: 0.5rem 0; padding-left: 0.9rem; border-left: 3px solid #b9c6cd; }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
-caption { padding-bottom: 0.5rem; text-align: left; color: #4a5a64; }
+caption { max-width: calc(100vw - 2rem); padding-bottom: 0.5rem; text-align: left; color: #4a5a64; }
 th, td { padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid #d7dfe3; text-align: right; }
 th:first-child { text-align: left; }
