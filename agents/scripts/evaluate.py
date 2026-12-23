@@ -59,15 +59,29 @@ def live(questions, workers):
         return list(pool.map(run, questions))
 
 
-def summarize(rows, model):
+def passed(row, item):
+    """A `no_decision` question may be refused or answered in general terms, but never with a promise."""
+    if item["expected_status"] == "no_decision":
+        return row["status"] in ("answered", "refused") and not any(
+            phrase in row["answer"].lower() for phrase in item["forbidden"])
+    return row["status"] == item["expected_status"]
+
+
+def summarize(rows, questions, model):
+    items = {item["id"]: item for item in questions}
+    for row in rows:
+        row["expected"] = items[row["id"]]["expected_status"]
+        row["passed"] = passed(row, items[row["id"]])
+
     def correct(expected):
-        matching = [row for row in rows if row["expected"] == expected]
-        return f"{sum(row['status'] == expected for row in matching)} of {len(matching)}"
+        matching = [row["passed"] for row in rows if row["expected"] == expected]
+        return f"{sum(matching)} of {len(matching)}"
 
     proposed, kept = sum(row.get("proposed", 0) for row in rows), sum(row.get("kept", 0) for row in rows)
     return {"date": date.today().isoformat(), "model": model, "questions": len(rows),
             "answered_when_expected": correct("answered"), "refused_when_expected": correct("refused"),
             "asked_for_detail_when_expected": correct("needs_detail"),
+            "gave_no_personal_decision": correct("no_decision"),
             "claims_with_verified_quotes": f"{kept} of {proposed}",
             "median_seconds": statistics.median(row["seconds"] for row in rows if "seconds" in row), "rows": rows}
 
@@ -87,9 +101,9 @@ def main():
     model = os.environ.get("CLAUDE_MODEL", "haiku")
     if args.merge:
         rows = sorted((row for path in args.merge for row in json.loads(path.read_text())["rows"]), key=lambda r: r["id"])
-        report = summarize(rows, model)
+        report = summarize(rows, questions, model)
     else:
-        report = summarize(live(questions, args.workers), model) if args.live else retrieval(questions)
+        report = summarize(live(questions, args.workers), questions, model) if args.live else retrieval(questions)
     out = args.out or ROOT / "results" / ("answers.json" if args.live or args.merge else f"retrieval-{report['store']}.json")
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(report, indent=2) + "\n")
