@@ -1,0 +1,13 @@
+{
+  "engine": "fakesnow (local Snowflake emulator)",
+  "months": 95,
+  "first_month": "2019-01",
+  "last_month": "2026-11",
+  "totals_checked": 1995,
+  "exact_checks": 1966,
+  "exact_mismatches": 0,
+  "range_mismatches": 0,
+  "fact_rows": 9324,
+  "suppressed_rows": 1087,
+  "rejected": []
+}

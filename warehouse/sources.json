@@ -1,0 +1,477 @@
+[
+ {
+  "file": "February2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/03/February2019Caseload.xlsx",
+  "sha256": "c8d5f7d61a9b0977bd1f3151a37b9752859d9c1e38b67ba43054327a5ff2e5fc"
+ },
+ {
+  "file": "January2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/03/January2019Caseload.xlsx",
+  "sha256": "8dc93fca20547524761df52e82f6f59a555de3c264e8afb62d03841fc46e2006"
+ },
+ {
+  "file": "March2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/04/March2019Caseload.xlsx",
+  "sha256": "575f220e07b215ca6d4ac3bcda09b854c51547ea937ac9b0e15d563ec9998834"
+ },
+ {
+  "file": "April2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/06/April2019Caseload.xlsx",
+  "sha256": "5a9196bb290582aa97438a86b2b0c84e2c66f216005174fa5c23844483f19a5a"
+ },
+ {
+  "file": "May2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/06/May2019Caseload.xlsx",
+  "sha256": "2b6dd00a8f441712c328876567122d7d17507cf126854112a3fcf943ba56263b"
+ },
+ {
+  "file": "July2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/08/July2019Caseload.xlsx",
+  "sha256": "c5b53565b69d9381a63e83bf39e447e9da57f5da0e7e5305bbf156d27d3becc4"
+ },
+ {
+  "file": "June2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/08/June2019Caseload.xlsx",
+  "sha256": "ae5c83425efd55c8c9ac72afe315e92fd7e54351e094f4adc0ff011ad0aa6b10"
+ },
+ {
+  "file": "August2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/09/August2019Caseload.xlsx",
+  "sha256": "6c44ea482ec3a5da1970a6f9e3bd943396a8611895baf444765a57dd2de4315f"
+ },
+ {
+  "file": "September2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/10/September2019Caseload.xlsx",
+  "sha256": "25a619886009def8d280c54918c1ad10bba4755d94118362d134290eae3bbc95"
+ },
+ {
+  "file": "October2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/11/October2019Caseload.xlsx",
+  "sha256": "2337959e562f5b2a0bafc7e21720098b225b827a431305928783ea6f36c501b7"
+ },
+ {
+  "file": "November2019Caseload.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2019/12/November2019Caseload.xlsx",
+  "sha256": "568b5654bf9ea38c5909ba6e96ed76c884d5ec0f35e1c973e3751113d20ee408"
+ },
+ {
+  "file": "DDS_Caseload_2019-Dec.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/01/DDS_Caseload_2019-Dec.xlsx",
+  "sha256": "ffe65d870553185e781d1b157236aad44e6611f28cc11ced0bdd3056274a399c"
+ },
+ {
+  "file": "DDS_Caseload_2020_January.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/02/DDS_Caseload_2020_January.xlsx",
+  "sha256": "839d6e777c58c168ca8b588712d6967627b12cc5a84b499be9e584fdf2de8061"
+ },
+ {
+  "file": "DDS_Caseload_2020_February.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/03/DDS_Caseload_2020_February.xlsx",
+  "sha256": "e9c6a58534685e83938a96122d0b59ee37805b09b680ef4a1de9b776383b0a75"
+ },
+ {
+  "file": "Caseload-Redacted-2020_March.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/04/Caseload-Redacted-2020_March.xlsx",
+  "sha256": "8fdc407027044554f1dbaf51626e8f8bd8622d873d43d185e07e2a9556a66829"
+ },
+ {
+  "file": "Caseload-Redacted-2020_April.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/05/Caseload-Redacted-2020_April.xlsx",
+  "sha256": "e903db3dd039482085891ad4305908ff6c00b9d53a678bb477214e4a2b8b7990"
+ },
+ {
+  "file": "Caseload-Redacted-2020_05_May.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/06/Caseload-Redacted-2020_05_May.xlsx",
+  "sha256": "cacbeeb180eb838edc6db19373ad336257a7316644c4c7f6649b35085916344d"
+ },
+ {
+  "file": "Caseload-Redacted-2020_06_June.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/07/Caseload-Redacted-2020_06_June.xlsx",
+  "sha256": "0409fac8ba906af635b3928fe9d8818f14fababba73de866cc3158d148109e32"
+ },
+ {
+  "file": "Caseload-Redacted-2020_July.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/08/Caseload-Redacted-2020_July.xlsx",
+  "sha256": "7432286102a7c707e4530c3f3b80af648ab1939957b5dc15b6727b76572125ef"
+ },
+ {
+  "file": "Caseload-Redacted-2020.08.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/09/Caseload-Redacted-2020.08.xlsx",
+  "sha256": "90e0c6e46a1e4486db09495524855d08df78ca8f0fe0afef458a79f19bbb7aa3"
+ },
+ {
+  "file": "Caseload-Redacted-2020.09.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/10/Caseload-Redacted-2020.09.xlsx",
+  "sha256": "ae1e8cdaf964cdfa91b7e9dfb257fd9770379ccf900935a9fbab085672357e3a"
+ },
+ {
+  "file": "Caseload-Redacted-2020.10.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/11/Caseload-Redacted-2020.10.xlsx",
+  "sha256": "4276bc423dea32e18d117e2d7f6515bae6adcc80a78fdc41808d7d05f560dd01"
+ },
+ {
+  "file": "Caseload_Redacted_2020_11.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2020/12/Caseload_Redacted_2020_11.xlsx",
+  "sha256": "b3d14f1b21bc171c131a2f38dc12aa0dc92797cfba8cf00629a651969559b6d5"
+ },
+ {
+  "file": "Caseload_Redacted_2020_12.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/01/Caseload_Redacted_2020_12.xlsx",
+  "sha256": "454bdfa28e6cbb748c11e81d242c291fae001aea00e6945a6b95e0f899f72349"
+ },
+ {
+  "file": "Caseload_Redacted_2021_01.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/02/Caseload_Redacted_2021_01.xlsx",
+  "sha256": "290d3108c2236e08ac645fad87b93783af33551bfebe4fc59988a3d5af220361"
+ },
+ {
+  "file": "Caseload_Redacted_2021_02.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Caseload_Redacted_2021_02.xlsx",
+  "sha256": "0c275424fe28725f0d042890e191c503eed01ed120bceba29b96d2c16d1ee430"
+ },
+ {
+  "file": "Caseload_Redacted_2021_03.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/04/Caseload_Redacted_2021_03.xlsx",
+  "sha256": "f92316f68d48168129b2c3e36412f496f76b2f8413ae5611cf96e1d1892bf2d6"
+ },
+ {
+  "file": "Caseload_Redacted_2021_04.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/05/Caseload_Redacted_2021_04.xlsx",
+  "sha256": "ab2df3318b4d41ed65939ca51bc0d60ea600fc28f55f0027e31b75d852e0d61b"
+ },
+ {
+  "file": "Caseload_Redacted_2021_05.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/06/Caseload_Redacted_2021_05.xlsx",
+  "sha256": "f55afc2c49da60d8215e060a079a855a8862bccce3b2b12a53935ea7abd7ce56"
+ },
+ {
+  "file": "Caseload_Redacted_2021_06.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/07/Caseload_Redacted_2021_06.xlsx",
+  "sha256": "ac1ee3ed271c453c00e4c4e721cb09b2ba708636dd6a9c46bf1be7216ec732f1"
+ },
+ {
+  "file": "Caseload_Redacted_2021_07.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/08/Caseload_Redacted_2021_07.xlsx",
+  "sha256": "4d557d3b9c0f3ce54863b1262b8087cba329f86accde48fd8ea76b8f967e86e1"
+ },
+ {
+  "file": "Caseload-Redacted-2021.08-Revised.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/10/Caseload-Redacted-2021.08-Revised.xlsx",
+  "sha256": "fb038dcf899189de17c7824f417e1728a14155830f111786a87000a9af1542d8"
+ },
+ {
+  "file": "Caseload-Redacted-2021.09.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/10/Caseload-Redacted-2021.09.xlsx",
+  "sha256": "a252fee92d12996cdb6190e05ecf64d5cbe862dc9751c8747ea6ee6c1d690d45"
+ },
+ {
+  "file": "Caseload-Redacted-2021-10.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/11/Caseload-Redacted-2021-10.xlsx",
+  "sha256": "36d0403478ed328464dcde7d613a8dd5805719884f06fc31b17a822969ce57b2"
+ },
+ {
+  "file": "Caseload_Redacted_2021_11.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2021/12/Caseload_Redacted_2021_11.xlsx",
+  "sha256": "d90c0065c7218fabac6bb3f2589aa8c40b1b2ca9673bd8fa92abc2c839567993"
+ },
+ {
+  "file": "Caseload_Redacted_2021_12.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/01/Caseload_Redacted_2021_12.xlsx",
+  "sha256": "fef9b1282b293dae8a995506253ccbd39981b827f06fc45abbdc8641a51bdfe6"
+ },
+ {
+  "file": "Caseload_Redacted_2022_01.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/02/Caseload_Redacted_2022_01.xlsx",
+  "sha256": "701a6aa19eaf4e324126a690368c43c06775a1ab4e054cd3cf1adb7e4a09fa51"
+ },
+ {
+  "file": "Caseload_Redacted_2022_02.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/03/Caseload_Redacted_2022_02.xlsx",
+  "sha256": "0106889d0e10a7732175a5d609ad34515bc22498e1f77a143418bc5e92ca37ec"
+ },
+ {
+  "file": "Caseload_Redacted_2022_03.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/04/Caseload_Redacted_2022_03.xlsx",
+  "sha256": "d34ac2cc68598559e29674bf9b67091d52c6d6c199fb881a7363dd816a330763"
+ },
+ {
+  "file": "Caseload_Redacted_2022_04.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/05/Caseload_Redacted_2022_04.xlsx",
+  "sha256": "2700b8d8f563212436c01f1336c63a6e1bcb3b05e5e1be0ff7fae8b9c7501c98"
+ },
+ {
+  "file": "Caseload_Redacted_2022_05.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/Caseload_Redacted_2022_05.xlsx",
+  "sha256": "3318202598af30c409f1d566d90df42a8c81a67aec4d3d38cbc4568eadfa8fd7"
+ },
+ {
+  "file": "Caseload_Redacted_2022_06.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/07/Caseload_Redacted_2022_06.xlsx",
+  "sha256": "9bd42cc9b6a03446e40cf0a2644d8346b10571bbc4e5b2ab3c2954e89c05101e"
+ },
+ {
+  "file": "Caseload_Redacted_2022_07.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/08/Caseload_Redacted_2022_07.xlsx",
+  "sha256": "d8ebcec9f527791fbe347f4271af9d411b91d504b96e167553cb29659da0d681"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2022.08.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/10/Caseload-Redacted-rev2022-2022.08.xlsx",
+  "sha256": "9fb559c70c781920fa13f53287d2d614dc45e0f6a1e333bf07523e3310bc5281"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2022.09.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/10/Caseload-Redacted-rev2022-2022.09.xlsx",
+  "sha256": "20318353e5e19e1c7e53113b1778dca0cb546dfa3019cb19f7afc9c44b384f3a"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2022.10.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/11/Caseload-Redacted-rev2022-2022.10.xlsx",
+  "sha256": "e2626ee7523f759757dce70b641033576f3a3eb30357030be1c65558ac0ef896"
+ },
+ {
+  "file": "Caseload_Redacted_2022_11.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2022/12/Caseload_Redacted_2022_11.xlsx",
+  "sha256": "5d9accf31cacda39cd96a9634463bc9b2d27bec15b8e627a72d8131f3f1d6f8d"
+ },
+ {
+  "file": "Caseload_Redacted_2022_12.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/01/Caseload_Redacted_2022_12.xlsx",
+  "sha256": "14d4c8becd6ab728d0fc99fdb818b8270b09679e732d11484d5ef67dcaea538d"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.01.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/02/Caseload-Redacted-rev2022-2023.01.xlsx",
+  "sha256": "cda586e61b3f991038fa57e309a39182ed5d1a72d0ec030fb1645aaaabaf3b8f"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.02.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/03/Caseload-Redacted-rev2022-2023.02.xlsx",
+  "sha256": "4a8b8cb855d9befd1aa6eb234e5505441b9092f45c1ee732111f4208a06018d0"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.03.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/04/Caseload-Redacted-rev2022-2023.03.xlsx",
+  "sha256": "09297b7b4da23b005ddd544176037a58b4253854c1a16581d09637cc9c67691f"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.04.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/05/Caseload-Redacted-rev2022-2023.04.xlsx",
+  "sha256": "c137105d9717dab6b46feaad3e0aa2c60c46ca5c576ece8ff2c5d0b03b486099"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.05.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/07/Caseload-Redacted-rev2022-2023.05.xlsx",
+  "sha256": "8aa7627b0201e506025d36316385a2c1dd1374367672fc48560885a6e85cb0e9"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.06.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/07/Caseload-Redacted-rev2022-2023.06.xlsx",
+  "sha256": "f95392a550fe44f6478c4a89d8bb21004010e8ca61f3dac23535bcccdeabad0d"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.07.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/08/Caseload-Redacted-rev2022-2023.07.xlsx",
+  "sha256": "bc9b1bb707d769f28c525285420981f746ce0dc6dfa1bb88b6e4f51bd414fceb"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.08.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/09/Caseload-Redacted-rev2022-2023.08.xlsx",
+  "sha256": "8e9b96602135f27382beed29f82f60f324aa14e564004919c128a522d687cd1a"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.09.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/10/Caseload-Redacted-rev2022-2023.09.xlsx",
+  "sha256": "b254c4a50579c66ca3b1d9cf446209cbe99387e36d8292994d9b53410b9447be"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.10.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/11/Caseload-Redacted-rev2022-2023.10.xlsx",
+  "sha256": "c9c61be803c64b42d32de9613bd4b82d00b0b51bc2b61aa41892b49f861d1f11"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.11.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2023/12/Caseload-Redacted-rev2022-2023.11.xlsx",
+  "sha256": "44a8fe7817fad1069efb1674fac6e456664bdd4250c64fdc6fc7028c88648f07"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2023.12.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/01/Caseload-Redacted-rev2022-2023.12.xlsx",
+  "sha256": "0d7336b9725cbf9483f13b03bc040025c070950628e7ce8109fed5b084243c0f"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2024.01.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/02/Caseload-Redacted-rev2022-2024.01.xlsx",
+  "sha256": "b04a00ff11ea79877804ae4614a30fb18f18626916f69bce6444869531a444bf"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2024.02.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/03/Caseload-Redacted-rev2022-2024.02.xlsx",
+  "sha256": "71ffc97ebcff24e140f41201c1cdb2390b050e797604daa2787d2ae8deacd87e"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022-2024.03.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/04/Caseload-Redacted-rev2022-2024.03.xlsx",
+  "sha256": "d906f85879a7c438e9fbbd4d15f52326d124126daebb6b57cd9ce58e6bbfd55d"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024_04.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/05/Caseload_Redacted_rev2022_2024_04.xlsx",
+  "sha256": "c31d275f1fb3ffec25057ea2b3bbabb4d02f4062cf1e80296418b48748f888b7"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024_05.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/06/Caseload_Redacted_rev2022_2024_05.xlsx",
+  "sha256": "b6e6dc483aaaa13180d990b2281fae9713b2b19b976608d4cd13db255ca1001f"
+ },
+ {
+  "file": "Caseload-Redacted-rev2022_2024_06.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/07/Caseload-Redacted-rev2022_2024_06.xlsx",
+  "sha256": "80f526289f7b4eddb278bfbcda8c879f3c68ded6f5a2855f965428373d4ec4d5"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.07.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/08/Caseload_Redacted_rev2022_2024.07.xlsx",
+  "sha256": "d0b96298a716015df9dc63f52b63f97e09a970276b3b953d0b3fcd5966947c95"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.08.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/09/Caseload_Redacted_rev2022_2024.08.xlsx",
+  "sha256": "c5b747d6e9ebc093e8d742f8580d8cb0bd3f9e06d3156aa1210091fc9376a814"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.09.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/10/Caseload_Redacted_rev2022_2024.09.xlsx",
+  "sha256": "4f2cf0064a11f43a6b096c566889ea53e6e299a637dbb99203687801dae6721c"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.10.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/11/Caseload_Redacted_rev2022_2024.10.xlsx",
+  "sha256": "bbf1fbf78084373dca1436c6b157c0b4cafae65e53fd4b2b418cf14afdb22828"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.11.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2024/12/Caseload_Redacted_rev2022_2024.11.xlsx",
+  "sha256": "8b59ee93ac3a6f214f788e6cd10d993bb802eb0cedde721b2f8b22ed33fb5268"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2024.12.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/01/Caseload_Redacted_rev2022_2024.12.xlsx",
+  "sha256": "9cfe227b010056e7632191cdfd2700145547d8b8335d60adccb155fbd3d6c63f"
+ },
+ {
+  "file": "Caseload_Redacted_rev2022_2025.01.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/02/Caseload_Redacted_rev2022_2025.01.xlsx",
+  "sha256": "f59814d2f9d4d49acbd0b46caa3d628d3d9309614dc879daf312616f6f42ea9e"
+ },
+ {
+  "file": "CaseloadReport_rev2022-2025-Feb.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/03/CaseloadReport_rev2022-2025-Feb.xlsx",
+  "sha256": "b472eab7a26cfe40143ca07511e5284f3a83d7277abbd41c52b49a72d9719ca7"
+ },
+ {
+  "file": "Caseload_RedactedRev2022_202503.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/04/Caseload_RedactedRev2022_202503.xlsx",
+  "sha256": "75458d68053c2c661af242f0e4ca026886d75bc41c300467347639aa825baef3"
+ },
+ {
+  "file": "CaseloadRedactedRrev2022_202504.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/05/CaseloadRedactedRrev2022_202504.xlsx",
+  "sha256": "b65d2ddad484689dadf25e4836c63f97d170c9f2268553b2722b8847b0965c26"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202505.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/06/CaseloadRedacted_rev2022_202505.xlsx",
+  "sha256": "d610730353eb73ff49e562417957064f48508a1826b4541d44e22b5ebeef5c11"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202506.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/07/CaseloadRedacted_rev2022_202506.xlsx",
+  "sha256": "a5879ed2fbd18f1b394d883d499d0f6124030515ce4bad3feece529c093731eb"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202507.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/08/CaseloadRedacted_rev2022_202507.xlsx",
+  "sha256": "66d759fc5d7fc16fbf19e0eb97011607af52e95f899eb386666a9f5b549e1ebf"
+ },
+ {
+  "file": "MonthlyConsumerCaseload_202508.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/09/MonthlyConsumerCaseload_202508.xlsx",
+  "sha256": "c57ceea07e6b6e685230d7a958b911bc0c5a46e467d74375eb320fb6e825df94"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202509.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/10/CaseloadRedacted_rev2022_202509.xlsx",
+  "sha256": "6417087f28c8af9c84d67063a9f727983f9835b7400e8016fbbfc63490b915c7"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202510.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/11/CaseloadRedacted_rev2022_202510.xlsx",
+  "sha256": "6f11cb9780e8d2b8094985fb14b5ed8e16f76b4ce4e5146460e00cf4fa222421"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202511.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2025/12/CaseloadRedacted_rev2022_202511.xlsx",
+  "sha256": "a1f2968513f5e0099bb7e71e70583a6f1f8130fc3d0e77db0ab0f0251f6dcb46"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202512.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/01/CaseloadRedacted_rev2022_202512.xlsx",
+  "sha256": "c547fb12886d02d1ccf081d2ca077d5b61e4d6ac32bd235c5cf3a2837de8b754"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202601.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/02/CaseloadRedacted_rev2022_202601.xlsx",
+  "sha256": "bb7208b181a316f2ed6ef02db08ad74a3cd675bd37805e371c4893fe519f2c3c"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202602.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/03/CaseloadRedacted_rev2022_202602.xlsx",
+  "sha256": "37a3e9bfdf24a5ff6a65f495881900c90de9ae805d6c91c7a345fcafc7539e65"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202603.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/04/CaseloadRedacted_rev2022_202603.xlsx",
+  "sha256": "e6abe98a40f80f66a40f93c80b2b7ab0722eb27eb4522127389835c49e1cebf5"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202604.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/05/CaseloadRedacted_rev2022_202604.xlsx",
+  "sha256": "653c5815f2074f3d2495cad84c0fa6fb7a3c79ff543520a9c2b8d2bd184e66f0"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202605.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/06/CaseloadRedacted_rev2022_202605.xlsx",
+  "sha256": "3ad6d8f6e68820e1d363844649a3f186d0514c213e6512add91d01e4c26ebaea"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202606.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/07/CaseloadRedacted_rev2022_202606.xlsx",
+  "sha256": "bbd466bba9f61d4a4e6b9e59c3691cb62c9c78a15dbabb0f186fb4b9e4340e9b"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202607.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/08/CaseloadRedacted_rev2022_202607.xlsx",
+  "sha256": "abc65f29fd80bf12707e31a49ab2e6409b2ea44817d0044bf2926bd5bce56f40"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202608.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/09/CaseloadRedacted_rev2022_202608.xlsx",
+  "sha256": "88d1a9821de648a379f8847f28185876ed65ccbd805892c15931edce256fdc5d"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202609.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/10/CaseloadRedacted_rev2022_202609.xlsx",
+  "sha256": "56ba3cb4e638c609cdbe7379889a14bf7a1e8863ccf7ee95219347c309246923"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202610.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/11/CaseloadRedacted_rev2022_202610.xlsx",
+  "sha256": "d2346a3efcfbd96b51065a094f5f1b9d5487fa0be3ff85ab278a3c97c77ed304"
+ },
+ {
+  "file": "CaseloadRedacted_rev2022_202611.xlsx",
+  "url": "https://www.dds.ca.gov/wp-content/uploads/2026/12/CaseloadRedacted_rev2022_202611.xlsx",
+  "sha256": "ae60c14ee0e7f175c862aa502de446948799d1688f6b828f29aa704bbad55bc6"
+ }
+]
