@@ -1,0 +1,130 @@
+{
+  "generated": "2026-12-23",
+  "target": "Active caseload (status 2)",
+  "horizon_months": 6,
+  "backtest_months": [
+    "2024-12",
+    "2026-11"
+  ],
+  "metrics": {
+    "model": {
+      "mae": 181.5,
+      "mape": 0.8
+    },
+    "last_value": {
+      "mae": 742.0,
+      "mape": 3.63
+    },
+    "drift": {
+      "mae": 179.8,
+      "mape": 0.79
+    }
+  },
+  "forecasts": [
+    {
+      "regional_center": "Alta California",
+      "month": "2027-05",
+      "predicted": 34669
+    },
+    {
+      "regional_center": "Central Valley",
+      "month": "2027-05",
+      "predicted": 32610
+    },
+    {
+      "regional_center": "East Bay",
+      "month": "2027-05",
+      "predicted": 28110
+    },
+    {
+      "regional_center": "Eastern LA",
+      "month": "2027-05",
+      "predicted": 15066
+    },
+    {
+      "regional_center": "Far Northern",
+      "month": "2027-05",
+      "predicted": 10936
+    },
+    {
+      "regional_center": "Golden Gate",
+      "month": "2027-05",
+      "predicted": 10605
+    },
+    {
+      "regional_center": "Harbor",
+      "month": "2027-05",
+      "predicted": 19163
+    },
+    {
+      "regional_center": "Inland",
+      "month": "2027-05",
+      "predicted": 51143
+    },
+    {
+      "regional_center": "Kern",
+      "month": "2027-05",
+      "predicted": 15044
+    },
+    {
+      "regional_center": "Lanterman",
+      "month": "2027-05",
+      "predicted": 13215
+    },
+    {
+      "regional_center": "North Bay",
+      "month": "2027-05",
+      "predicted": 11170
+    },
+    {
+      "regional_center": "North LA",
+      "month": "2027-05",
+      "predicted": 38434
+    },
+    {
+      "regional_center": "Orange County",
+      "month": "2027-05",
+      "predicted": 26310
+    },
+    {
+      "regional_center": "Redwood Coast",
+      "month": "2027-05",
+      "predicted": 5126
+    },
+    {
+      "regional_center": "San Andreas",
+      "month": "2027-05",
+      "predicted": 19065
+    },
+    {
+      "regional_center": "San Diego",
+      "month": "2027-05",
+      "predicted": 42639
+    },
+    {
+      "regional_center": "San Gabriel Pomona",
+      "month": "2027-05",
+      "predicted": 16154
+    },
+    {
+      "regional_center": "South Central",
+      "month": "2027-05",
+      "predicted": 22542
+    },
+    {
+      "regional_center": "Tri Counties",
+      "month": "2027-05",
+      "predicted": 17795
+    },
+    {
+      "regional_center": "Valley Mountain",
+      "month": "2027-05",
+      "predicted": 22764
+    },
+    {
+      "regional_center": "Westside",
+      "month": "2027-05",
+      "predicted": 11276
+    }
+  ]
+}
