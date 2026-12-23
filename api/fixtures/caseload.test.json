@@ -1,0 +1,5 @@
+[
+  { "month": "2026-10", "regional_center": "Test North", "status": "Active", "low": 90, "high": 90, "suppressed": false },
+  { "month": "2026-11", "regional_center": "Test North", "status": "Active", "low": 100, "high": 100, "suppressed": false },
+  { "month": "2026-11", "regional_center": "Test South", "status": "State operated", "low": 1, "high": 10, "suppressed": true }
+]
