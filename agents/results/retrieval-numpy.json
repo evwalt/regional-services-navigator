@@ -4,9 +4,9 @@
   "chunks": 218,
   "questions": 14,
   "hit_rate_at_1": 0.571,
-  "hit_rate_at_3": 0.929,
+  "hit_rate_at_3": 0.857,
   "hit_rate_at_5": 1.0,
-  "median_ms": 7.5,
+  "median_ms": 8.4,
   "rows": [
     {
       "id": 1,
@@ -30,7 +30,7 @@
     },
     {
       "id": 6,
-      "rank": 2
+      "rank": 4
     },
     {
       "id": 7,
