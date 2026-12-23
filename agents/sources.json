@@ -1,0 +1,58 @@
+[
+  {
+    "file": "eligibility.html",
+    "title": "Regional center eligibility",
+    "url": "https://www.dds.ca.gov/general/eligibility/",
+    "fetched": "2026-12-23",
+    "sha256": "b07d6a16a2fd595aec74e93842d23f6a40db547cabb3177bfe475286ac155e28"
+  },
+  {
+    "file": "ipp.html",
+    "title": "Individual Program Plan",
+    "url": "https://www.dds.ca.gov/rc/ipp/",
+    "fetched": "2026-12-23",
+    "sha256": "3eabad2bb5a8854e17257235d38549f0cb6f29ab9c3d5bb36247cb479ca16445"
+  },
+  {
+    "file": "listings.html",
+    "title": "Regional center listings",
+    "url": "https://www.dds.ca.gov/rc/listings/",
+    "fetched": "2026-12-23",
+    "sha256": "2bd6e6bdb7a13523cb64ef614343963a76ecdf706e7ebad2f76c91bdf8decdd7"
+  },
+  {
+    "file": "appeals.html",
+    "title": "Appeals, complaints, and comments",
+    "url": "https://www.dds.ca.gov/general/appeals-complaints-comments/",
+    "fetched": "2026-12-23",
+    "sha256": "3c20ad97f880b7bb0b19865e28c3861c12580ecb7587699457a7fa4a1e3d89c3"
+  },
+  {
+    "file": "eligibility-guide.pdf",
+    "title": "Eligibility guide for parents",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2024/11/Eligibility_Guide_for_Parents_20240927.pdf",
+    "fetched": "2026-12-23",
+    "sha256": "44971ca058d4a3155c13f8ae9798ce784e1d06c1bacdbfdb1e73848b646708ff"
+  },
+  {
+    "file": "provisional-faqs.pdf",
+    "title": "Provisional eligibility FAQs",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+    "fetched": "2026-12-23",
+    "sha256": "46df911e5f66840be0aa0b31f474e79964d79c639edf225c4b066019bd678c46"
+  },
+  {
+    "file": "lanterman-guide.pdf",
+    "title": "A Consumer's Guide to the Lanterman Act",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Consumer_Guide_To_The_Lanterman_Act.pdf",
+    "fetched": "2026-12-23",
+    "sha256": "628ef0d3a4c4adf8239639ea9a18858b2a52e574ce65e9e5f9dfd6bfad5fe51e"
+  },
+  {
+    "file": "your-plan.pdf",
+    "title": "Your Plan",
+    "url": "https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf",
+    "fetched": "2026-12-23",
+    "sha256": "63272aff4ef5a20bbda36a9599d874237cc67288628dd73067ef7e998bad14d0"
+  }
+]

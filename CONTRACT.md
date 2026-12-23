@@ -10,4 +10,4 @@
 
 `warehouse/out/caseload.json`: array of `{"month": "2026-11", "regional_center": "Alta California", "status": "Active", "low": 100, "high": 100, "suppressed": false}`. Suppressed cells have low 1, high 10, suppressed true.
 
-`forecast/out/forecast.json`: `{"generated": "...", "metrics": {"model": {"mae": 0, "mape": 0}, "baseline": {"mae": 0, "mape": 0}}, "forecasts": [{"regional_center": "...", "month": "2026-12", "predicted": 0}]}`.
+`forecast/out/forecast.json`: `{"generated": "...", "metrics": {"model": {"mae": 0, "mape": 0}, "last_value": {"mae": 0, "mape": 0}, "drift": {"mae": 0, "mape": 0}}, "forecasts": [{"regional_center": "...", "month": "2026-12", "predicted": 0}]}`.

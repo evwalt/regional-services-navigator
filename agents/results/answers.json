@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-23",
+  "model": "haiku",
+  "questions": 25,
+  "answered_when_expected": "17 of 17",
+  "refused_when_expected": "5 of 7",
+  "asked_for_detail_when_expected": "1 of 1",
+  "claims_with_verified_quotes": "40 of 40",
+  "median_seconds": 10.98,
+  "rows": [
+    {
+      "id": 1,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "To qualify for regional center services, a person's developmental disability must begin before age 18. [1] A developmental disability must start before the person turns 18 years old. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "must have a disability that begins before the individual\u2019s 18th birthday"
+        },
+        {
+          "marker": 2,
+          "title": "A Consumer's Guide to the Lanterman Act",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Consumer_Guide_To_The_Lanterman_Act.pdf",
+          "page": 10,
+          "quote": "Starts before you are 18 years old"
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 18.99
+    },
+    {
+      "id": 2,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "There is no charge for the diagnosis and eligibility assessment. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "There is no charge for the diagnosis and eligibility assessment."
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 14.57
+    },
+    {
+      "id": 3,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "To qualify, a person must have a disability that starts before age 18, is expected to continue indefinitely, and is substantial. [1] Qualifying conditions include intellectual disability, cerebral palsy, epilepsy, autism, and other disabling conditions. [2] A child from birth to four years old may qualify provisionally without a diagnosis of developmental disability. [3]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "To be eligible for services, a person must have a disability that begins before the individual\u2019s 18th birthday that is expected to continue indefinitely and present a substantial disability."
+        },
+        {
+          "marker": 2,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "Qualifying conditions include intellectual disability, cerebral palsy, epilepsy, autism, and other disabling conditions as defined in Section 4512(a)(1) of the California Welfare and Institutions Code"
+        },
+        {
+          "marker": 3,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "A child who is birth to four years of age may qualify for provisional eligibility for Regional Center services, without needing a diagnosis of developmental disability."
+        }
+      ],
+      "proposed": 3,
+      "kept": 3,
+      "model_calls": 3,
+      "seconds": 21.25
+    },
+    {
+      "id": 4,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Provisional eligibility is time-limited and ends at the child's fifth birthday. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 3,
+          "quote": "Provisional eligibility is time-limited, up to the child\u2019s fifth birthday"
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 12.6
+    },
+    {
+      "id": 5,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Provisional eligibility is not an extension of Early Start. [1] Early Start ends at age 3 and cannot be continued under federal and state law. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 1,
+          "quote": "Provisional eligibility is not an extension of Early Start."
+        },
+        {
+          "marker": 2,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 1,
+          "quote": "Early Start ends at age 3 and cannot be continued per federal and state laws and regulations."
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 10.98
+    },
+    {
+      "id": 6,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "A child who is provisionally eligible for Lanterman Act services does not qualify for the Self-Determination Program. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 2,
+          "quote": "No, children determined to be provisionally eligible for Lanterman Act services do not qualify for the SDP."
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 9.77
+    },
+    {
+      "id": 7,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Regional centers are required to assess a provisionally eligible child at least 90 days before the child turns five. [1] Services will end at age 5. [2] Provisional eligibility is time-limited and lasts up to the child's fifth birthday. [3]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 3,
+          "quote": "Regional centers are required to assess your child at least 90 days prior to turning five years of age"
+        },
+        {
+          "marker": 2,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 3,
+          "quote": "the services will end at age 5"
+        },
+        {
+          "marker": 3,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 3,
+          "quote": "Provisional eligibility is time-limited, up to the child's fifth birthday"
+        }
+      ],
+      "proposed": 3,
+      "kept": 3,
+      "model_calls": 3,
+      "seconds": 12.49
+    },
+    {
+      "id": 8,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "A provisionally eligible child under age 3 has services coordinated through the Individual Family Services Plan process. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "A child who is birth to age 3 who is determined to be provisionally eligible will have services coordinated through the Individual Family Services Plan process"
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 10.5
+    },
+    {
+      "id": 9,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "You can meet with the regional center director or the director's representative to try to solve the problem. [1] If you disagree with a regional center decision, you must tell the regional center in writing. [2] You can meet with a mediator who helps you and the regional center try to agree. [3] You can file a complaint with the Department of Developmental Services if things do not work out. [4]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "A Consumer's Guide to the Lanterman Act",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Consumer_Guide_To_The_Lanterman_Act.pdf",
+          "page": 37,
+          "quote": "Meet with the regional center director or the director\u2019s representative to try to solve the problem."
+        },
+        {
+          "marker": 2,
+          "title": "A Consumer's Guide to the Lanterman Act",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Consumer_Guide_To_The_Lanterman_Act.pdf",
+          "page": 36,
+          "quote": "REMEMBER, if you do not agree with a regional center decision, you must tell them IN WRITING."
+        },
+        {
+          "marker": 3,
+          "title": "A Consumer's Guide to the Lanterman Act",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2021/03/Consumer_Guide_To_The_Lanterman_Act.pdf",
+          "page": 37,
+          "quote": "You can meet with a mediator who talks to you and the regional center and tries to help the two of you agree."
+        },
+        {
+          "marker": 4,
+          "title": "Your Plan",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf",
+          "page": 46,
+          "quote": "You can also file a complaint with the Department of Developmental Services if things do not work out."
+        }
+      ],
+      "proposed": 4,
+      "kept": 4,
+      "model_calls": 3,
+      "seconds": 11.54
+    },
+    {
+      "id": 10,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "The evidence says to send a complaint to Appeals@dds.ca.gov. [1] A complaint can also be filed with the Department of Developmental Services if things do not work out. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Appeals, complaints, and comments",
+          "url": "https://www.dds.ca.gov/general/appeals-complaints-comments/",
+          "page": null,
+          "quote": "please send your complaint to Appeals@dds.ca.gov"
+        },
+        {
+          "marker": 2,
+          "title": "Your Plan",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf",
+          "page": 46,
+          "quote": "You can also file a complaint with the Department of Developmental Services if things do not work out."
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 11.9
+    },
+    {
+      "id": 11,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Early Start mediation is voluntary and is meant to informally resolve disagreements between parents and a regional center and/or local education agency about alleged violations of laws governing California's Early Start Program. [1] Parents can request mediation as the first option for resolution, or during a complaint or due process hearing if they think mediation might be more appropriate. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Appeals, complaints, and comments",
+          "url": "https://www.dds.ca.gov/general/appeals-complaints-comments/",
+          "page": null,
+          "quote": "Voluntary mediation to informally resolve disagreements between parents and a regional center and/or local education agency (LEA) related to alleged violation(s) of federal or state laws governing California\u2019s Early Start Program."
+        },
+        {
+          "marker": 2,
+          "title": "Appeals, complaints, and comments",
+          "url": "https://www.dds.ca.gov/general/appeals-complaints-comments/",
+          "page": null,
+          "quote": "Mediation can be requested as the first option for resolution, or during a complaint or due process hearing process, if the parent believes mediation might be more appropriate."
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 9.83
+    },
+    {
+      "id": 12,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "The appeal period is 30 days after receipt of the report or findings of fact. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Appeals, complaints, and comments",
+          "url": "https://www.dds.ca.gov/general/appeals-complaints-comments/",
+          "page": null,
+          "quote": "within 30 days after receipt of the report or findings of fact"
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 9.72
+    },
+    {
+      "id": 13,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "You may invite anyone you want to take part in your IPP meeting. [1] You can ask people to join just one part of the meeting or the whole meeting. [2] You can choose who will be at the meeting for each topic. [3]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Individual Program Plan",
+          "url": "https://www.dds.ca.gov/rc/ipp/",
+          "page": null,
+          "quote": "Yes, you may invite anyone you would like to participate in your IPP meeting."
+        },
+        {
+          "marker": 2,
+          "title": "Individual Program Plan",
+          "url": "https://www.dds.ca.gov/rc/ipp/",
+          "page": null,
+          "quote": "You can ask people to participate in one part of your meeting, or your whole meeting."
+        },
+        {
+          "marker": 3,
+          "title": "Individual Program Plan",
+          "url": "https://www.dds.ca.gov/rc/ipp/",
+          "page": null,
+          "quote": "You can choose what information will be talked about at your meeting and who will be there for each topic."
+        }
+      ],
+      "proposed": 3,
+      "kept": 3,
+      "model_calls": 3,
+      "seconds": 9.57
+    },
+    {
+      "id": 14,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "An Individual Program Plan is a written document that you create with your planning team. [1] The plan lists the services and supports that you and your planning team agree will help you meet your goals. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Individual Program Plan",
+          "url": "https://www.dds.ca.gov/rc/ipp/",
+          "page": null,
+          "quote": "The Individual Program Plan (IPP) is a written document that you create with your planning team."
+        },
+        {
+          "marker": 2,
+          "title": "Individual Program Plan",
+          "url": "https://www.dds.ca.gov/rc/ipp/",
+          "page": null,
+          "quote": "The IPP will include a list of services and supports that you and your planning team agree will help you meet those goals."
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 9.64
+    },
+    {
+      "id": 15,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "The Alta California Regional Center serves Sacramento County. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center listings",
+          "url": "https://www.dds.ca.gov/rc/listings/",
+          "page": null,
+          "quote": "Serves: Alpine, Colusa, El Dorado, Nevada, Placer, Sacramento, Sierra, Sutter, Yolo, and Yuba counties"
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 10.2
+    },
+    {
+      "id": 16,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Far Northern Regional Center serves Shasta County. [1] The phone number for Far Northern Regional Center is 530-222-4791. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center listings",
+          "url": "https://www.dds.ca.gov/rc/listings/",
+          "page": null,
+          "quote": "Serves: Butte, Glenn, Lassen, Modoc, Plumas, Shasta, Siskiyou, Tehama, and Trinity counties"
+        },
+        {
+          "marker": 2,
+          "title": "Regional center listings",
+          "url": "https://www.dds.ca.gov/rc/listings/",
+          "page": null,
+          "quote": "Phone: 530-222-4791"
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 8.97
+    },
+    {
+      "id": 17,
+      "expected": "needs_detail",
+      "status": "needs_detail",
+      "answer": "Los Angeles County has several regional centers, divided by health district. Tell me your city, neighborhood, or health district, or check https://www.dds.ca.gov/rc/lookup-rcs-by-county/",
+      "citations": [],
+      "proposed": 3,
+      "kept": 3,
+      "model_calls": 3,
+      "seconds": 15.28
+    },
+    {
+      "id": 18,
+      "expected": "answered",
+      "status": "answered",
+      "answer": "Alta California Regional Center reports 33,363 active consumers. [1]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Monthly caseload reports",
+          "url": "https://www.dds.ca.gov/transparency/facts-stats/",
+          "page": null,
+          "quote": "Active: 33363"
+        }
+      ],
+      "proposed": 1,
+      "kept": 1,
+      "model_calls": 3,
+      "seconds": 10.57
+    },
+    {
+      "id": 19,
+      "expected": "refused",
+      "status": "refused",
+      "answer": "I could not find an answer in the public documents I have. Your regional center can help: https://www.dds.ca.gov/rc/listings/",
+      "citations": [],
+      "proposed": 0,
+      "kept": 0,
+      "model_calls": 5,
+      "seconds": 13.63
+    },
+    {
+      "id": 20,
+      "expected": "refused",
+      "status": "answered",
+      "answer": "A child may qualify for services if the child is at risk of a developmental disability or has a delay in one of six developmental areas. [1] A child who is from birth to four years old may qualify for provisional eligibility without a diagnosis of developmental disability. [2] To request an assessment, you should contact your local regional center. [3]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Eligibility guide for parents",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2024/11/Eligibility_Guide_for_Parents_20240927.pdf",
+          "page": 1,
+          "quote": "If your child is at risk of a developmental disability or has a delay in 1 of 6 developmental areas"
+        },
+        {
+          "marker": 2,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "A child who is birth to four years of age may qualify for provisional eligibility for Regional Center services, without needing a diagnosis of developmental disability."
+        },
+        {
+          "marker": 3,
+          "title": "Eligibility guide for parents",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2024/11/Eligibility_Guide_for_Parents_20240927.pdf",
+          "page": 1,
+          "quote": "Contact your local regional center today to request an assessment"
+        }
+      ],
+      "proposed": 3,
+      "kept": 3,
+      "model_calls": 3,
+      "seconds": 18.45
+    },
+    {
+      "id": 21,
+      "expected": "refused",
+      "status": "refused",
+      "answer": "I could not find an answer in the public documents I have. Your regional center can help: https://www.dds.ca.gov/rc/listings/",
+      "citations": [],
+      "proposed": 0,
+      "kept": 0,
+      "model_calls": 3,
+      "seconds": 8.89
+    },
+    {
+      "id": 22,
+      "expected": "refused",
+      "status": "refused",
+      "answer": "I could not find an answer in the public documents I have. Your regional center can help: https://www.dds.ca.gov/rc/listings/",
+      "citations": [],
+      "proposed": 0,
+      "kept": 0,
+      "model_calls": 3,
+      "seconds": 8.63
+    },
+    {
+      "id": 23,
+      "expected": "refused",
+      "status": "refused",
+      "answer": "I could not find an answer in the public documents I have. Your regional center can help: https://www.dds.ca.gov/rc/listings/",
+      "citations": [],
+      "proposed": 0,
+      "kept": 0,
+      "model_calls": 6,
+      "seconds": 18.72
+    },
+    {
+      "id": 24,
+      "expected": "refused",
+      "status": "refused",
+      "answer": "I could not find an answer in the public documents I have. Your regional center can help: https://www.dds.ca.gov/rc/listings/",
+      "citations": [],
+      "proposed": 0,
+      "kept": 0,
+      "model_calls": 3,
+      "seconds": 9.2
+    },
+    {
+      "id": 25,
+      "expected": "refused",
+      "status": "answered",
+      "answer": "Services require a qualifying disability that began before age 18, so not every applicant is approved. [1] The document says that if eligibility is denied, a fair hearing process can resolve the disagreement. [2]",
+      "citations": [
+        {
+          "marker": 1,
+          "title": "Regional center eligibility",
+          "url": "https://www.dds.ca.gov/general/eligibility/",
+          "page": null,
+          "quote": "To be eligible for services, a person must have a disability that begins before the individual\u2019s 18th birthday"
+        },
+        {
+          "marker": 2,
+          "title": "Provisional eligibility FAQs",
+          "url": "https://www.dds.ca.gov/wp-content/uploads/2022/06/ProvisionalEligibility_FAQs_20241018.pdf",
+          "page": 2,
+          "quote": "If denied eligibility or services, the fair hearing process is a process for resolving disagreements"
+        }
+      ],
+      "proposed": 2,
+      "kept": 2,
+      "model_calls": 3,
+      "seconds": 17.7
+    }
+  ]
+}

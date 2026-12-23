@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "store": "numpy",
+  "chunks": 218,
+  "questions": 14,
+  "hit_rate_at_1": 0.571,
+  "hit_rate_at_3": 0.929,
+  "hit_rate_at_5": 1.0,
+  "median_ms": 7.5,
+  "rows": [
+    {
+      "id": 1,
+      "rank": 2
+    },
+    {
+      "id": 2,
+      "rank": 1
+    },
+    {
+      "id": 3,
+      "rank": 3
+    },
+    {
+      "id": 4,
+      "rank": 4
+    },
+    {
+      "id": 5,
+      "rank": 1
+    },
+    {
+      "id": 6,
+      "rank": 2
+    },
+    {
+      "id": 7,
+      "rank": 1
+    },
+    {
+      "id": 8,
+      "rank": 2
+    },
+    {
+      "id": 9,
+      "rank": 1
+    },
+    {
+      "id": 10,
+      "rank": 1
+    },
+    {
+      "id": 11,
+      "rank": 1
+    },
+    {
+      "id": 12,
+      "rank": 1
+    },
+    {
+      "id": 13,
+      "rank": 1
+    },
+    {
+      "id": 14,
+      "rank": 2
+    }
+  ]
+}
