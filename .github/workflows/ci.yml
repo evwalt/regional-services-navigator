@@ -41,7 +41,8 @@ jobs:
         with:
           path: agents/data/model
           key: model-${{ hashFiles('agents/scripts/fetch_model.py') }}
-      - run: pip install --only-binary=:all: -r agents/requirements.txt -r warehouse/requirements.txt
+      - run: >-
+          pip install --only-binary=:all: -r agents/requirements.txt -r warehouse/requirements.txt
       - run: python agents/scripts/fetch_model.py
       - run: pytest -q
       - name: Measure retrieval on the real documents in OpenSearch
